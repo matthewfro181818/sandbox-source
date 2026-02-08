@@ -1,0 +1,6 @@
+Tutorial:gf:1
+Faraday:human:1
+Mutiliation:ragdoll:1
+Dollhouse:dad:1
+Interaction:buddy:1
+Spyware:secret:1
